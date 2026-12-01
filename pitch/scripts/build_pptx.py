@@ -740,7 +740,7 @@ def slide_9_team():
     qr_card = box(s, 8.85, 0.8, 3.75, 5.9, fill=WHITE, radius=0.08, name=None)
     qr = image(s, A / 'qr-github.png', 9.17, 1.05, 3.1, 3.1)
     url = text(s, 8.95, 4.25, 3.55, 0.9, [[('Code source & démo', {'bold': True, 'colour': NAVY, 'size': 15})],
-                                          [('github.com/Ziadelyazidi07/NeuroCare1', {'colour': BLUE, 'size': 12})]], align=PP_ALIGN.CENTER)
+                                          [('github.com/Ziadelyazidi07/neuroCare', {'colour': BLUE, 'size': 12})]], align=PP_ALIGN.CENTER)
     logo = image(s, A / 'neurocare-logo-transparent.png', 9.95, 5.2, h=1.3)
     qr_g = group(s, [qr_card, qr, url, logo], 'QRCode')
     logo_bg = None

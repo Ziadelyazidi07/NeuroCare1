@@ -20,7 +20,7 @@ ASSETS = ROOT / 'pitch' / 'assets'
 ICONS = ASSETS / 'icons'
 LOGO = ROOT / 'mobile' / 'assets' / 'images' / 'neurocare-logo.png'
 VECTOR = ROOT / 'mobile' / 'node_modules' / '@expo' / 'vector-icons' / 'build' / 'vendor' / 'react-native-vector-icons'
-REPO_URL = 'https://github.com/Ziadelyazidi07/NeuroCare1'
+REPO_URL = 'https://github.com/Ziadelyazidi07/neuroCare'
 
 # Icônes du deck : nom Ionicons -> couleur.
 DECK_ICONS = {

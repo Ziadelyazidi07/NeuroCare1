@@ -84,7 +84,7 @@ Accessibilité de l'espace senior : police ≥ 24, boutons ≥ 64 dp, contraste 
 **Prérequis :** Docker Desktop, Node.js 20+, Expo Go sur un téléphone (ou un émulateur).
 
 ```bash
-git clone https://github.com/Ziadelyazidi07/NeuroCare1.git neurocare
+git clone https://github.com/Ziadelyazidi07/neuroCare.git neurocare
 cd neurocare/infra
 cp .env.example .env              # renseigner les secrets ; SPRING_PROFILES_ACTIVE=demo pour les données fictives
 docker compose up -d --build      # PostgreSQL, MinIO, backend, audio-service, assistant-service
